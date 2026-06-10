@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NovaSec AI — IA e Segurança para Empresas</title>
+  <meta name="description" content="NovaSec AI — Tecnologia, IA e Segurança para empresas modernas. Automatize processos, proteja dados e modernize sua empresa." />
+
+  <!-- Fonte -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Canvas de partículas -->
+  <canvas id="bgCanvas"></canvas>
+
+  <!-- Barra de progresso -->
+  <div id="scrollProgress"></div>
+
+  <!-- HEADER -->
+  <header id="header">
+    <nav class="nav container">
+      <a href="#hero" class="logo">◆ Nova<span>Sec AI</span></a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#solucoes">Soluções</a></li>
+        <li><a href="#numeros">Resultados</a></li>
+        <li><a href="https://wa.me/551199932313" target="_blank" class="btn-nav">Falar no WhatsApp</a></li>
+      </ul>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="container hero-content">
+      <span class="badge">Tecnologia • IA • Segurança</span>
+      <h1>IA e Segurança para empresas que <span class="grad">querem crescer</span>.</h1>
+      <p>Automatize processos, proteja dados e modernize sua empresa com soluções inteligentes e profissionais.</p>
+      <div class="hero-actions">
+        <a href="https://wa.me/5511979932313" target="_blank" class="btn btn-primary">Falar no WhatsApp</a>
+        <a href="#servicos" class="btn btn-ghost">Conhecer Serviços</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVIÇOS -->
+  <section id="servicos">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="tag">Serviços</span>
+        <h2>Soluções Inteligentes</h2>
+        <p>Tecnologia de ponta para impulsionar e proteger o seu negócio.</p>
+      </div>
+
+      <div class="grid">
+        <div class="card reveal">
+          <div class="icon">🤖</div>
+          <h3>IA & Automação</h3>
+          <p>Automação inteligente para atendimento, processos e produtividade empresarial.</p>
+        </div>
+        <div class="card reveal">
+          <div class="icon">🔒</div>
+          <h3>Cyber Security</h3>
+          <p>Proteção digital, análise de riscos e fortalecimento da segurança empresarial.</p>
+        </div>
+        <div class="card reveal">
+          <div class="icon">💻</div>
+          <h3>Desenvolvimento Web</h3>
+          <p>Sites modernos e soluções digitais personalizadas.</p>
+        </div>
+        <div class="card reveal">
+          <div class="icon">🛠️</div>
+          <h3>Suporte Técnico</h3>
+          <p>Atendimento remoto e suporte corporativo profissional.</p>
+        </div>
+        <div class="card reveal">
+          <div class="icon">☁️</div>
+          <h3>Infraestrutura Cloud</h3>
+          <p>Soluções escaláveis e seguras para crescimento empresarial.</p>
+        </div>
+        <div class="card reveal">
+          <div class="icon">📊</div>
+          <h3>Consultoria Tech</h3>
+          <p>Estratégias tecnológicas para modernizar empresas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOLUÇÕES / PROBLEMAS -->
+  <section id="solucoes">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="tag">Soluções</span>
+        <h2>Problemas que Resolvemos</h2>
+        <p>Identificamos os gargalos da sua empresa e entregamos a solução certa.</p>
+      </div>
+
+      <div class="grid">
+        <div class="card reveal">
+          <div class="icon">⏳</div>
+          <h3>Demora no Atendimento</h3>
+          <p>Respostas rápidas e automáticas para seus clientes, a qualquer hora.</p>
+        </div>
+        <div class="card reveal">
+          <div class="icon">📝</div>
+          <h3>Processos Manuais</h3>
+          <p>Automatizamos tarefas repetitivas e liberamos sua equipe.</p>
+        </div>
+        <div class="card reveal">
+          <div class="icon">📉</div>
+          <h3>Perda de Clientes</h3>
+          <p>Atendimento eficiente que aumenta a retenção e a satisfação.</p>
+        </div>
+        <div class="card reveal">
+          <div class="icon">🛡️</div>
+          <h3>Falhas de Segurança</h3>
+          <p>Proteção avançada contra ameaças e vazamento de dados.</p>
+        </div>
+        <div class="card reveal">
+          <div class="icon">🗂️</div>
+          <h3>Falta de Organização</h3>
+          <p>Tudo no lugar certo, com controle total das informações.</p>
+        </div>
+        <div class="card reveal">
+          <div class="icon">⚙️</div>
+          <h3>Falta de Automação</h3>
+          <p>Implementamos automações que aceleram o seu dia a dia.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BENEFÍCIOS -->
+  <section id="beneficios">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="tag">Benefícios</span>
+        <h2>Resultados que Você Sente</h2>
+        <p>Impacto real no desempenho e na segurança do seu negócio.</p>
+      </div>
+
+      <div class="grid">
+        <div class="card reveal">
+          <div class="icon">⚡</div>
+          <h3>Automação Inteligente</h3>
+          <p>Processos rápidos, sem retrabalho.</p>
+        </div>
+        <div class="card reveal">
+          <div class="icon">🕐</div>
+          <h3>Atendimento 24h</h3>
+          <p>Disponível sempre que seu cliente precisar.</p>
+        </div>
+        <div class="card reveal">
+          <div class="icon">🚀</div>
+          <h3>Mais Produtividade</h3>
+          <p>Sua equipe faz mais em menos tempo.</p>
+        </div>
+        <div class="card reveal">
+          <div class="icon">🔐</div>
+          <h3>Mais Segurança</h3>
+          <p>Proteção avançada para seus dados.</p>
+        </div>
+        <div class="card reveal">
+          <div class="icon">🧠</div>
+          <h3>Decisões Inteligentes</h3>
+          <p>Dados organizados para decisões melhores.</p>
+        </div>
+        <div class="card reveal">
+          <div class="icon">📋</div>
+          <h3>Organização Empresarial</h3>
+          <p>Tudo no lugar, com controle total.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NÚMEROS / STATS -->
+  <section class="stats" id="numeros">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat reveal">
+          <div class="num" data-count="100">0</div>
+          <div class="label">Projetos Concluídos</div>
+        </div>
+        <div class="stat reveal">
+          <div class="num" data-count="30">0</div>
+          <div class="label">Empresas Atendidas</div>
+        </div>
+        <div class="stat reveal">
+          <div class="num" data-count="99" data-suffix="%">0</div>
+          <div class="label">Satisfação dos Clientes</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#hero" class="logo">◆ Nova<span>Sec AI</span></a>
+          <p>Tecnologia, IA e Segurança para empresas modernas.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Navegação</h4>
+          <a href="#hero">Home</a>
+          <a href="#servicos">Serviços</a>
+          <a href="#solucoes">Soluções</a>
+        </div>
+        <div class="footer-col">
+  <h4>Redes Sociais</h4>
+  <a href="https://instagram.com/novasec_ia" target="_blank" rel="noopener">Instagram</a>
+  <a href="https://wa.me/5511979932313" target="_blank" rel="noopener">WhatsApp</a>
+  <a href="https://linkedin.com/company/SEUPERFIL" target="_blank" rel="noopener">LinkedIn</a>
+</div>
+
+      </div>
+      <div class="footer-bottom">
+        © <span id="year"></span> NovaSec AI — Tecnologia, IA e Segurança. Todos os direitos reservados.
+      </div>
+    </div>
+  </footer>
+
+  <!-- TO-TOP -->
+  <button id="toTop" aria-label="Voltar ao topo">↑</button>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+</body>
+</html>
